@@ -20,3 +20,4 @@ spec:
         memory: "64Mi"
   dnsPolicy: ClusterFirst
   restartPolicy: Always
+
